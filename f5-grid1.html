@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grid Layout</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 1125px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 80px 275px 100px;
+        }
+
+        .box {
+            border: 1px solid white;
+        }
+
+        /* Header */
+        .logo {
+            padding: 0 12px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .links {
+            padding: 0 12px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* Main sections */
+        .main1,
+        .main2 {
+            position: relative;
+        }
+
+        .small-box {
+            width: 164px;
+            height: 126px;
+            background-color: #08a9f0;
+
+            position: absolute;
+            top: 74px;
+            left: 385px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        /* Footer */
+        .footer1,
+        .footer2 {
+            padding: 12px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="box logo">
+            Logo
+        </div>
+
+        <div class="box links">
+            Links
+        </div>
+
+        <!-- Main -->
+        <div class="box main1">
+            <div class="small-box">
+                Small<br>
+                Square Box
+            </div>
+        </div>
+
+        <div class="box main2">
+            <div class="small-box">
+                Small<br>
+                Square Box
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="box footer1">
+            Footer1
+        </div>
+
+        <div class="box footer2">
+            Footer2
+        </div>
+
+    </div>
+
+</body>
+</html>
