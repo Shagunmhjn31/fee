@@ -1,0 +1,32 @@
+otes app
+
+which files are in notes app
+App.jsx	Main application component
+Navbar.jsx	 
+Notes.jsx	
+NoteItem.jsx	
+AddNote.jsx	
+SearchBar.jsx
+App.css	Styles s
+index.css	
+main.jsx	
+index.html	
+package.json
+README.md
+	
+what is the need of those files
+we are dividing are application into multipe files because of resuablity and readability. Each file handles different component and it is easy to maintain the code, fix the errors , and 
+
+
+describe what is written there in each file 
+
+index.html provides the webpage.
+main.jsx loads the React application.
+App.jsx combines all components.
+Navbar.jsx displays the app name.
+AddNote.jsx lets you write a new note.
+Notes.jsx displays all saved notes.
+NoteItem.jsx displays each individual note.
+SearchBar.jsx helps you find a particular note.
+CSS files make everything look attractive.
+
